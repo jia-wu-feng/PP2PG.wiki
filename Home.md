@@ -101,7 +101,21 @@ Two genome-based alignment results file, containing 2 folders. One is the phasin
     g2_genome/g2onlyreads.bam --- reads that only mapped to the g2 genome
 
     g1_g2_Phasing_Report.txt --- Final Phasing Reads Report
+Example:
 
-![image1](https://github.com/jia-wu-feng/PP2PG/tree/master/img/img2.png)
-
-Fig. 2 Final Phasing Reads Report
+    ==========================
+    Final Phasing Reads Report
+    ==========================
+    
+    Phasing Data Type:      Iso-Seq (PacBio Isoform Sequence).
+    
+    Note: When calculating the Separation Rate, the reads which are unmapped in two parental genomes are discarded.
+    
+    Type of reads:  Read Counts
+    MH63 reads:     129
+    ZS97 reads:      129
+    Unknown reads:  47
+    Only mapped MH63 reads: 2
+    Only mapped ZS97 reads: 3
+    
+    Separation Rate:        83.23%
