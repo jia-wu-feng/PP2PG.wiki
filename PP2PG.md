@@ -1,4 +1,4 @@
-# ## ### ## ### ## # ****Welcome to the PP2PG wiki!
+****Welcome to the PP2PG wiki!
 
 ## PP2PG(Phasing pipeline based on two parental genomes)
 
