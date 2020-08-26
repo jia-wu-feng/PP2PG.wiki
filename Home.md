@@ -102,5 +102,6 @@ Two genome-based alignment results file, containing 2 folders. One is the phasin
 
     g1_g2_Phasing_Report.txt --- Final Phasing Reads Report
 
-![image2](https://github.com/jia-wu-feng/PP2PG/tree/master/img/img2.png)
+![image1](https://github.com/jia-wu-feng/PP2PG/tree/master/img/img2.png)
+
 Fig. 2 Final Phasing Reads Report
