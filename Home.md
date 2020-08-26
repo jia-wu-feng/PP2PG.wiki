@@ -67,12 +67,14 @@ Example:
     phasing.py --pt=<phase_type> --g1=<genome1_alignment> --g2=<genome2_alignment> 
                --snp=<snpfile> --gop1=<genome1_output_prefix> --gop2=<genome2_output_prefix>
 Example:
-  Iso-Seq
-    phasing.py --pt=Isoseq --g1=MH63.sam --g2=ZS97.sam --snp=MH63_ZS97.snp --gop1=MH63 --gop2=ZS97
-  RNA-Seq
-    phasing.py --pt=RNAseq --g1=RNA.MH63.sam --g2=RNA.ZS97.sam --snp=MH63_ZS97.snp --gop1=MH63 --gop2=ZS97
-  BS-Seq
-    phasing.py --pt=BSseq --g1=MH63_pe.bam --g2=ZS97_pe.bam --snp=MH63_ZS97.snp --gop1=MH63 --gop2=ZS97
+     Iso-Seq
+     phasing.py --pt=Isoseq --g1=MH63.sam --g2=ZS97.sam --snp=MH63_ZS97.snp --gop1=MH63 --gop2=ZS97
+
+     RNA-Seq
+     phasing.py --pt=RNAseq --g1=RNA.MH63.sam --g2=RNA.ZS97.sam --snp=MH63_ZS97.snp --gop1=MH63 --gop2=ZS97
+
+     BS-Seq
+     phasing.py --pt=BSseq --g1=MH63_pe.bam --g2=ZS97_pe.bam --snp=MH63_ZS97.snp --gop1=MH63 --gop2=ZS97
 
 4.Output file:
 
