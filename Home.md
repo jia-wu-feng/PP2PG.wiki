@@ -100,7 +100,9 @@ Two genome-based alignment results file, containing 2 folders. One is the phasin
     g2_genome/unknowreads.bam --- unknown reads mapped to g2 genome
     g2_genome/g2onlyreads.bam --- reads that only mapped to the g2 genome
 
-    g1_g2_Phasing_Report.txt --- Final Phasing Reads Report
+
+g1_g2_Phasing_Report.txt --- Final Phasing Reads Report
+
 Example:
 
     ==========================
