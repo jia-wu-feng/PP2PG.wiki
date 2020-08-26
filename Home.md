@@ -101,5 +101,6 @@ Two genome-based alignment results file, containing 2 folders. One is the phasin
     g2_genome/g2onlyreads.bam --- reads that only mapped to the g2 genome
 
     g1_g2_Phasing_Report.txt --- Final Phasing Reads Report
-    ![image2]()
-    Fig. 2 Final Phasing Reads Report
+
+![image2](https://github.com/jia-wu-feng/PP2PG/tree/master/img/img2.png)
+Fig. 2 Final Phasing Reads Report
