@@ -33,15 +33,21 @@ Fig.1 The phasing pipeline based on two parental genomes (PP2PG). It mainly cons
     as unmaped reads. 
 
 Example：
+
    Iso-Seq data
+
       ######Mapping to the two parental genomes for alignment by minimap2
       minimap2 -ax splice -uf --secondary=no -C5 -O6,24 -B4 --MD ../MH63.fa ../Isoseq.fa > MH63.sam
       minimap2 -ax splice -uf --secondary=no -C5 -O6,24 -B4 --MD ../ZS97.fa ../Isoseq.fa > ZS97.sam
+
    RNA-Seq data
+
       ######Mapping to the two parental genomes for alignment by hisat2
       hisat2 --dta -k 1 -x genome/MH63/MH63 -1 ../RNAseq_1.fq -2 ../RNAseq_2.fq -S RNA.MH63.sam
       hisat2 --dta -k 1 -x genome/ZS97/ZS97 -1 ../RNAseq_1.fq -2 ../RNAseq_2.fq -S RNA.ZS97.sam      
+
    BS-Seq data
+
       ######Mapping to the two parental genomes for alignment by bismark
       bismark --bowtie2 -B MH63 -genome genome/MH63 -1 ../BSseq_1.fq -2 ../BSseq_2.fq
       bismark --bowtie2 -B ZS97 -genome genome/ZS97 -1 ../BSseq_1.fq -2 ../BSseq_2.fq
