@@ -1,9 +1,9 @@
-****Welcome to the PP2PG wiki!
+Welcome to the PP2PG wiki!
 
-## PP2PG(Phasing pipeline based on two parental genomes)
+# PP2PG(Phasing pipeline based on two parental genomes)
 
 
-# Require: 
+## Require: 
   
   1) MUMmer     Version:4.0.0beta2 (https://github.com/mummer4/mummer)
   2) Bismark    Version:v0.22.1    (https://github.com/FelixKrueger/Bismark)
@@ -16,7 +16,7 @@
 
 Fig.1 The phasing pipeline based on two parental genomes (PP2PG). It mainly consists of four steps: (i) Mapping, (ii) SNP Calling, (iii) Phasing and (iv) Classification.
 
-# 1.Mapping:
+## 1.Mapping:
 
 1) The type of Iso-Seq reads was used minimap2 software for alignment:
 
@@ -52,7 +52,7 @@ Example：
       bismark --bowtie2 -B MH63 -genome genome/MH63 -1 ../BSseq_1.fq -2 ../BSseq_2.fq
       bismark --bowtie2 -B ZS97 -genome genome/ZS97 -1 ../BSseq_1.fq -2 ../BSseq_2.fq
 
-# 2.SNP Calling:
+## 2.SNP Calling:
 
     nucmer --mum --maxgap=500 --mincluster=100 --prefix=g1_g2 g1_genome.fa g1_genome.fa
     
@@ -68,7 +68,7 @@ Example:
     show-snps -C -H -I -T -r -l MH63_ZS97.filter.delta > MH63_ZS97.snp
 
 
-# 3.Scoring and Classification:
+## 3.Scoring and Classification:
 
     phasing.py --pt=<phase_type> --g1=<genome1_alignment> --g2=<genome2_alignment> 
                --snp=<snpfile> --gop1=<genome1_output_prefix> --gop2=<genome2_output_prefix>
@@ -86,7 +86,7 @@ Example:
      
      phasing.py --pt=BSseq --g1=MH63_pe.bam --g2=ZS97_pe.bam --snp=MH63_ZS97.snp --gop1=MH63 --gop2=ZS97
 
-# 4.Output file:
+## 4.Output file:
 
 Two genome-based alignment results file, containing 2 folders. One is the phasing results of g1 genome alignment, which includes: g1-synteny reads, g2-synteny reads, unknown reads, and reads that only mapped to the g1 genome; the other is the phasing results of g2 genome alignment, which includes: g1-synteny reads, g2-synteny reads, unknown reads, and reads that only mapped to the g2 genome.
 
