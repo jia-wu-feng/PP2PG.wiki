@@ -129,12 +129,15 @@ Example:
 #### Identification of alternative splicing
 
 (1) Samtools was used to convert the phasing bam files into sequence files. 
+
 (2) Then alignPacBio.py (TAPIS) was applied for correction, and run_tapis.py was applied for assembling the corrected transcripts (Abdel-Ghany et al. 2016). 
+
 (3) SUPPA2 was utilized to identify the alternative splicing (AS) from the transcripts which corrected and assembled by TAPIS (Trincado et al. 2018). 
 
 #### Identification of ASE genes
 
 (1) HTSeq (Anders, Pyl, and Huber 2015) was employed for counting the number of full-length transcripts. 
+
 (2) To identify the gene bias, binom.test in R language was applied for testing whether the ratio of alleles deviated from 0.5 ( total reads≥5,qvalue≤0.05 ).
 
 ### RNA-Seq:
