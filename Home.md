@@ -166,7 +166,7 @@ Example:
 (3) Cytosine report can be used to obtain each C methylation and unmethylation situation. Users can calculate the differential methylation sites and regions.
 
 
-
+## Reference
 Abdel-Ghany, S. E., M. Hamilton, J. L. Jacobi, P. Ngam, N. Devitt, F. Schilkey, A. Ben-Hur, and A. S. Reddy. 2016. 'A survey of the sorghum transcriptome using single-molecule long reads', Nat Commun, 7: 11706.
 
 Anders, S., P. T. Pyl, and W. Huber. 2015. 'HTSeq--a Python framework to work with high-throughput sequencing data', Bioinformatics, 31: 166-9.
