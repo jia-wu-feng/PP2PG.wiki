@@ -134,7 +134,7 @@ Example:
 
 (3) SUPPA2 was utilized to identify the alternative splicing (AS) from the transcripts which corrected and assembled by TAPIS (Trincado et al. 2018). 
 
-#### Identification of ASE genes
+#### Identification of allele-specific expressed (ASE) genes
 
 (1) HTSeq (Anders, Pyl, and Huber 2015) was employed for counting the number of full-length transcripts. 
 
@@ -160,7 +160,7 @@ Example:
 
 ### BS-Seq
 
-#### Identification of differentially methylated regions
+#### Identification of allele-specific DNA methylation (ASM)
 
 (1) samtools was used to sort bam files by name after phasing. 
 
