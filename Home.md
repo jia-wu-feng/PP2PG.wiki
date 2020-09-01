@@ -148,7 +148,7 @@ Example:
 
 (2) HTSeq (Anders, Pyl, and Huber 2015) was used to count reads for every sample after phasing. 
 
-(3) DESeq2 was performed to identify the differential expression between the parents and progeny(reads≥5,qvalue≤0.05 and |log2FoldChange|>1).
+(3) DESeq2 was performed to identify the differential expression (reads≥5, qvalue≤0.05 and |log2FoldChange|>1).
 
 #### Construction the allele co-expression network of SY63
 
