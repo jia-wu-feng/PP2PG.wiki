@@ -124,13 +124,13 @@ Example:
 
 ### Iso-Seq:
 
-Identification of alternative splicing
+#### Identification of alternative splicing
 
 (1) Samtools was used to convert the phasing bam files into sequence files. 
 (2) Then alignPacBio.py (TAPIS) was applied for correction, and run_tapis.py was applied for assembling the corrected transcripts (Abdel-Ghany et al. 2016). 
 (3) SUPPA2 was utilized to identify the alternative splicing (AS) from the transcripts which corrected and assembled by TAPIS (Trincado et al. 2018). 
 
-Identification of ASE genes
+#### Identification of ASE genes
 
 (1) HTSeq (Anders, Pyl, and Huber 2015) was employed for counting the number of full-length transcripts. 
 (2) To identify the gene bias, binom.test in R language was applied for testing whether the ratio of alleles deviated from 0.5 ( total reads≥5,qvalue≤0.05 ).
@@ -155,7 +155,7 @@ Identification of ASE genes
 
 ### BS-Seq
 
-Identification of differentially methylated regions
+#### Identification of differentially methylated regions
 
 (1) samtools was used to sort bam files by name after phasing. 
 
@@ -166,8 +166,13 @@ Identification of differentially methylated regions
 
 
 Abdel-Ghany, S. E., M. Hamilton, J. L. Jacobi, P. Ngam, N. Devitt, F. Schilkey, A. Ben-Hur, and A. S. Reddy. 2016. 'A survey of the sorghum transcriptome using single-molecule long reads', Nat Commun, 7: 11706.
+
 Anders, S., P. T. Pyl, and W. Huber. 2015. 'HTSeq--a Python framework to work with high-throughput sequencing data', Bioinformatics, 31: 166-9.
+
 Krueger, F., and S. R. Andrews. 2011. 'Bismark: a flexible aligner and methylation caller for Bisulfite-Seq applications', Bioinformatics, 27: 1571-2.
+
 Langfelder, P., and S. Horvath. 2008. 'WGCNA: an R package for weighted correlation network analysis', BMC Bioinformatics, 9: 559.
+
 Pertea, M., G. M. Pertea, C. M. Antonescu, T. C. Chang, J. T. Mendell, and S. L. Salzberg. 2015. 'StringTie enables improved reconstruction of a transcriptome from RNA-seq reads', Nat Biotechnol, 33: 290-5.
+
 Trincado, J. L., J. C. Entizne, G. Hysenaj, B. Singh, M. Skalic, D. J. Elliott, and E. Eyras. 2018. 'SUPPA2: fast, accurate, and uncertainty-aware differential splicing analysis across multiple conditions', Genome Biol, 19: 40.
