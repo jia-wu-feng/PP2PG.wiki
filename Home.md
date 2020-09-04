@@ -180,4 +180,4 @@ Langfelder, P., and S. Horvath. 2008. 'WGCNA: an R package for weighted correlat
 
 Pertea, M., G. M. Pertea, C. M. Antonescu, T. C. Chang, J. T. Mendell, and S. L. Salzberg. 2015. 'StringTie enables improved reconstruction of a transcriptome from RNA-seq reads', _Nat Biotechnol_, 33: 290-5.
 
-Trincado, J. L., J. C. Entizne, G. Hysenaj, B. Singh, M. Skalic, D. J. Elliott, and E. Eyras. 2018. 'SUPPA2: fast, accurate, and uncertainty-aware differential splicing analysis across multiple conditions',_ Genome Biol_, 19: 40.
+Trincado, J. L., J. C. Entizne, G. Hysenaj, B. Singh, M. Skalic, D. J. Elliott, and E. Eyras. 2018. 'SUPPA2: fast, accurate, and uncertainty-aware differential splicing analysis across multiple conditions', _ Genome Biol_, 19: 40.
