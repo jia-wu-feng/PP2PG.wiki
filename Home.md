@@ -170,7 +170,7 @@ Example:
 
 
 ## Reference
-Abdel-Ghany, S. E., M. Hamilton, J. L. Jacobi, P. Ngam, N. Devitt, F. Schilkey, A. Ben-Hur, and A. S. Reddy. 2016. 'A survey of the sorghum transcriptome using single-molecule long reads', _ Nat Commun_ , 7: 11706.
+Abdel-Ghany, S. E., M. Hamilton, J. L. Jacobi, P. Ngam, N. Devitt, F. Schilkey, A. Ben-Hur, and A. S. Reddy. 2016. 'A survey of the sorghum transcriptome using single-molecule long reads', _Nat_ _Commun_ , 7: 11706.
 
 Anders, S., P. T. Pyl, and W. Huber. 2015. 'HTSeq--a Python framework to work with high-throughput sequencing data', _Bioinformatics_, 31: 166-9.
 
