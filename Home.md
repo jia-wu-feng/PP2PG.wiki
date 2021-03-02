@@ -54,7 +54,7 @@ Example：
 
 ## 2.SNP Calling:
 
-    nucmer --mum --maxgap=500 --mincluster=100 --prefix=g1_g2 g1_genome.fa g1_genome.fa
+    nucmer --mum --maxgap=500 --mincluster=100 --prefix=g1_g2 g1_genome.fa g2_genome.fa
     
     delta-filter -1 -q -r g1_g2.delta > g1_g2.filter.delta
     
