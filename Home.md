@@ -178,14 +178,14 @@ Example:
 
 
 ## Reference
-Abdel-Ghany, S. E., M. Hamilton, J. L. Jacobi, P. Ngam, N. Devitt, F. Schilkey, A. Ben-Hur, and A. S. Reddy. 2016. 'A survey of the sorghum transcriptome using single-molecule long reads', _Nat_ _Commun_ , 7: 11706.
+Abdel-Ghany, S. E., M. Hamilton, J. L. Jacobi, P. Ngam, N. Devitt, F. Schilkey, A. Ben-Hur, and A. S. Reddy. 2016. A survey of the sorghum transcriptome using single-molecule long reads, _Nat_ _Commun_ , 7: 11706.
 
-Anders, S., P. T. Pyl, and W. Huber. 2015. 'HTSeq--a Python framework to work with high-throughput sequencing data', _Bioinformatics_, 31: 166-9.
+Anders, S., P. T. Pyl, and W. Huber. 2015. HTSeq--a Python framework to work with high-throughput sequencing data, _Bioinformatics_, 31: 166-9.
 
-Krueger, F., and S. R. Andrews. 2011. 'Bismark: a flexible aligner and methylation caller for Bisulfite-Seq applications', _Bioinformatics_, 27: 1571-2.
+Krueger, F., and S. R. Andrews. 2011. Bismark: a flexible aligner and methylation caller for Bisulfite-Seq applications, _Bioinformatics_, 27: 1571-2.
 
-Langfelder, P., and S. Horvath. 2008. 'WGCNA: an R package for weighted correlation network analysis', _BMC Bioinformatics_, 9: 559.
+Langfelder, P., and S. Horvath. 2008. WGCNA: an R package for weighted correlation network analysis, _BMC Bioinformatics_, 9: 559.
 
-Pertea, M., G. M. Pertea, C. M. Antonescu, T. C. Chang, J. T. Mendell, and S. L. Salzberg. 2015. 'StringTie enables improved reconstruction of a transcriptome from RNA-seq reads', _Nat_ _Biotechnol_, 33: 290-5.
+Pertea, M., G. M. Pertea, C. M. Antonescu, T. C. Chang, J. T. Mendell, and S. L. Salzberg. 2015. StringTie enables improved reconstruction of a transcriptome from RNA-seq reads, _Nat_ _Biotechnol_, 33: 290-5.
 
-Trincado, J. L., J. C. Entizne, G. Hysenaj, B. Singh, M. Skalic, D. J. Elliott, and E. Eyras. 2018. 'SUPPA2: fast, accurate, and uncertainty-aware differential splicing analysis across multiple conditions', _Genome_ _Biol_, 19: 40.
+Trincado, J. L., J. C. Entizne, G. Hysenaj, B. Singh, M. Skalic, D. J. Elliott, and E. Eyras. 2018. SUPPA2: fast, accurate, and uncertainty-aware differential splicing analysis across multiple conditions, _Genome_ _Biol_, 19: 40.
